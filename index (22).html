@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aleksandra Poznanić · Sound Healing Beograd</title>
+<meta name="description" content="Gong i sound bath iskustva, Peter Hess® zvučna masaža, sound healing i retreatovi u Beogradu. Aleksandra Poznanić.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#f4f2ee;--sand:#e4e6dd;--ink:#3a3633;--muted:#7d7770;--gold:#b08d57;--deep:#5e5a55;--sage:#b9c4b0;--line:#dfdcd5}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Jost',system-ui,sans-serif;font-weight:400;background:var(--bg);color:var(--ink);line-height:1.7;font-size:17px}
+  h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:400;line-height:1.1}
+  a{color:inherit}
+  .wrap{max-width:1000px;margin:0 auto;padding:0 22px}
+  .demo{background:var(--sand);color:var(--muted);font-size:13px;text-align:center;padding:7px 12px}
+  header{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+  .logo{font-family:'Cormorant Garamond',serif;font-size:24px;letter-spacing:1px}
+  .logo small{display:block;font-family:'Jost',sans-serif;font-size:11px;letter-spacing:3px;color:var(--gold);text-transform:uppercase}
+  nav a{margin-left:22px;text-decoration:none;font-size:15px;color:var(--muted)}
+  .hero{text-align:center;padding:40px 0 80px;position:relative}
+  .gong{position:relative;width:min(230px,58vw);aspect-ratio:1;margin:0 auto 38px}
+  .gong .core{position:absolute;inset:30%;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f3e2bd,#c9a66b 55%,#a8834c);box-shadow:0 12px 40px #b08d5766}
+  .gong .w{position:absolute;inset:30%;border-radius:50%;border:1px solid #b08d57;opacity:0;animation:wave 4.5s ease-out infinite}
+  .gong .w:nth-child(2){animation-delay:1.5s}.gong .w:nth-child(3){animation-delay:3s}
+  @keyframes wave{0%{transform:scale(1);opacity:.7}100%{transform:scale(2.6);opacity:0}}
+  .hero h1{font-size:clamp(40px,7vw,70px);margin-bottom:12px}
+  .hero h1 em{color:var(--gold)}
+  .hero p{color:var(--muted);max-width:520px;margin:0 auto 28px}
+  .btn{display:inline-block;background:var(--deep);color:#fff;text-decoration:none;font-weight:500;padding:14px 30px;border-radius:40px;letter-spacing:.5px}
+  .btn.light{background:transparent;color:var(--deep);border:1px solid var(--deep);margin-left:8px}
+  section{padding:70px 0}
+  h2{font-size:42px;text-align:center;margin-bottom:6px}
+  .lead{text-align:center;color:var(--muted);max-width:560px;margin:0 auto 40px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:30px 26px;text-align:center}
+  .card .ring{width:46px;height:46px;border-radius:50%;margin:0 auto 14px;border:2px solid var(--gold);box-shadow:0 0 0 6px var(--sand)}
+  .card h3{font-size:26px;margin-bottom:8px}
+  .card p{color:var(--muted);font-size:15px}
+  .about{background:#6b6761;color:#efe9e1}
+  .about .inner{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:center}
+  .about h2{text-align:left;color:#fff}
+  .about p{color:#d9cdbd;margin-top:12px}
+  .portrait{aspect-ratio:4/5;border-radius:200px 200px 16px 16px;background:linear-gradient(160deg,var(--sage),#8e958a);display:flex;align-items:flex-end;justify-content:center;padding:18px;color:#fff8;font-size:13px;text-align:center}
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;counter-reset:s}
+  .step{border-top:1px solid var(--gold);padding-top:18px}
+  .step::before{counter-increment:s;content:"0" counter(s);font-family:'Cormorant Garamond',serif;font-size:34px;color:var(--gold);display:block}
+  .step b{font-weight:500}
+  .step p{color:var(--muted);font-size:15px}
+  .cta{text-align:center;background:var(--sand)}
+  .events{display:grid;gap:14px;max-width:640px;margin:0 auto}
+  .ev{display:flex;gap:18px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 20px}
+  .ev .d{flex:none;width:64px;text-align:center;font-family:'Cormorant Garamond',serif;font-size:30px;line-height:1;color:var(--deep)}
+  .ev .d small{display:block;font-family:'Jost',sans-serif;font-size:11px;letter-spacing:2px;color:var(--gold)}
+  .ev p{color:var(--muted);font-size:15px}
+  .quote{text-align:center;font-family:'Cormorant Garamond',serif;font-size:clamp(30px,5vw,44px);padding:60px 22px;color:var(--deep)}
+  .quote em{color:var(--gold)}
+  .cta p{color:var(--muted);max-width:480px;margin:0 auto 26px}
+  footer{text-align:center;padding:30px 0 40px;color:var(--muted);font-size:14px}
+  .call{position:fixed;right:18px;bottom:18px;width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-decoration:none;background:rgba(74,70,66,.85);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid #e8d3a855;box-shadow:0 10px 30px #0003;z-index:50;transition:transform .2s}
+  .call:hover{transform:scale(1.06)}
+  @media(max-width:760px){nav{display:none}.btn.light{display:none}.about .inner{grid-template-columns:1fr}.about h2{text-align:center}.about p{text-align:center}.portrait{max-width:260px;margin:0 auto}}
+</style>
+</head>
+<body>
+
+<div class="demo">Primer sajta – izradio WebGlow Studio. Tekstovi i slike se menjaju po vašoj želji.</div>
+
+<div class="wrap">
+  <header>
+    <div class="logo">Aleksandra Poznanić<small>Sound Healing · Beograd</small></div>
+    <nav><a href="#seanse">Seanse</a><a href="#dogadjaji">Događaji</a><a href="#o-meni">O meni</a><a href="#zakazi">Zakaži</a></nav>
+  </header>
+
+  <div class="hero">
+    <div class="gong" aria-hidden="true"><span class="w"></span><span class="w"></span><span class="w"></span><span class="core"></span></div>
+    <h1>Otkrij moć <em>zvuka i vibracija</em></h1>
+    <p>Gong kupke, Peter Hess® zvučna masaža i wellness vikendi. Svaki susret počinje namerom, a ja kreiram prostor u kome možeš da se zaustaviš, oslušneš i povežeš sa sobom.</p>
+    <a class="btn" href="#zakazi">Zakaži seansu</a>
+    <a class="btn light" href="#seanse">Pogledaj seanse</a>
+  </div>
+</div>
+
+<section id="seanse" style="padding-top:10px">
+  <div class="wrap">
+    <h2>Seanse</h2>
+    <p class="lead">Svaka seansa je putovanje kroz zvuk i vibraciju, bez ikakvog predznanja.</p>
+    <div class="grid">
+      <div class="card"><div class="ring"></div><h3>Gong kupka</h3><p>Grupna iskustva u kojima vas talasi gonga i zdela vode u duboko opuštanje.</p></div>
+      <div class="card"><div class="ring"></div><h3>Peter Hess® zvučna masaža</h3><p>Individualni tretman sa zvučnim zdelama postavljenim na telo i oko njega.</p></div>
+      <div class="card"><div class="ring"></div><h3>Sound Healing</h3><p>Lične seanse prilagođene vama i onome što vam je u tom trenutku potrebno.</p></div>
+      <div class="card"><div class="ring"></div><h3>Wellness vikendi</h3><p>Nekoliko dana daleko od buke grada, uz zvuk, prirodu i tišinu.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="o-meni" class="about">
+  <div class="wrap inner">
+    <div class="portrait">ovde ide vaša fotografija</div>
+    <div>
+      <h2>O meni</h2>
+      <p>Ja sam Aleksandra i bavim se zvukom kao putem ka miru i ravnoteži. Kroz gong, zvučne zdele i Peter Hess® zvučnu masažu stvaram prostor u kome telo može da se opusti, a misli da se smire.</p>
+      <p>Ovde napišite par rečenica o tome kako ste počeli i šta vam zvuk znači.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Kako izgleda seansa</h2>
+    <p class="lead">Ne treba vam ništa osim udobne odeće i malo vremena za sebe.</p>
+    <div class="steps">
+      <div class="step"><b>Dolazak i smirivanje</b><p>Kratak razgovor i udoban položaj, ležeći ili sedeći.</p></div>
+      <div class="step"><b>Putovanje kroz zvuk</b><p>Gong, zdele i vibracije vas vode kroz seansu.</p></div>
+      <div class="step"><b>Povratak</b><p>Polako se vraćate, uz čaj i malo tišine.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="dogadjaji">
+  <div class="wrap">
+    <h2>Raspored događaja</h2>
+    <p class="lead">Primer kako bi izgledao vaš kalendar. Termine menjate sami svakog meseca.</p>
+    <div class="events">
+      <div class="ev"><div class="d"><small>SRE</small>20h</div><div><b>Gong kupka</b><p>Zemun, Casa Calma · svake nedelje nova tema</p></div></div>
+      <div class="ev"><div class="d"><small>SUB</small>13h</div><div><b>Gong kupka · dnevni termin</b><p>Zemun, Casa Calma</p></div></div>
+      <div class="ev"><div class="d"><small>FEB</small>26–28</div><div><b>Sound Healing &amp; Wellness vikend</b><p>Hotel Biogor · 26–28. februar 2027.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<div class="quote">I vibrate on the frequency of <em>love</em>.</div>
+
+<section id="zakazi" class="cta">
+  <div class="wrap">
+    <h2>Zakažite svoje mesto</h2>
+    <p>Termini i rezervacije za gong kupke, individualne seanse i wellness vikende.</p>
+    <a class="btn" href="https://ig.me/m/aleksandra_soundhealing" target="_blank" rel="noopener">Pišite mi na Instagramu</a>
+    <p style="margin-top:18px;font-size:14px">Ovde mogu da stoje i vaš telefon i mejl.</p>
+  </div>
+</section>
+
+<footer>© Aleksandra Poznanić · Sound Healing · Beograd · <a href="https://www.instagram.com/aleksandra_soundhealing/" target="_blank" rel="noopener">@aleksandra_soundhealing</a></footer>
+
+<a class="call" href="#zakazi" aria-label="Zakaži"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#e8d3a8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 1 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg></a>
+
+</body>
+</html>
